@@ -3,28 +3,28 @@
 class Bel < Formula
   desc "Find exploitable paths in source code with symbolic execution and the Z3 SMT solver"
   homepage "https://github.com/mehdi0/BEL"
-  version "1.2.0"
+  version "1.3.0"
   license "PolyForm-Noncommercial-1.0.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/mehdi0/BEL/releases/download/v1.2.0/bel-1.2.0-macos-arm64.tar.gz"
-      sha256 "155f9ac6393e3f0ea60b03f78813db2ce5a5eba834fa54c2f11386e7ea856b16"
+      url "https://github.com/mehdi0/BEL/releases/download/v1.3.0/bel-1.3.0-macos-arm64.tar.gz"
+      sha256 "96855b0e7995eb16c80625e1a40e162472054e9b7615aad2d56e3c257f96b385"
     end
     on_intel do
-      url "https://github.com/mehdi0/BEL/releases/download/v1.2.0/bel-1.2.0-macos-x86_64.tar.gz"
-      sha256 "3650f32b5cdf4b15cb9082e7396dd41969704bcd52cdf00297fa4a01dfb6b336"
+      url "https://github.com/mehdi0/BEL/releases/download/v1.3.0/bel-1.3.0-macos-x86_64.tar.gz"
+      sha256 "7576ecd85ff3da667007df23e182ef779596052cb181ca5485d68b3ea9f2cbb6"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mehdi0/BEL/releases/download/v1.2.0/bel-1.2.0-linux-arm64.tar.gz"
-      sha256 "efc4fbff2f9fb38ff9a09697d82e83ab8dd068fa1ce6b63bf6e7fb1cddeaa83c"
+      url "https://github.com/mehdi0/BEL/releases/download/v1.3.0/bel-1.3.0-linux-arm64.tar.gz"
+      sha256 "3b1c7e49965c3b18132ec34d2d43fc3a53e4eb856e529b2c2442126982092bf2"
     end
     on_intel do
-      url "https://github.com/mehdi0/BEL/releases/download/v1.2.0/bel-1.2.0-linux-x86_64.tar.gz"
-      sha256 "7d4f94c55267489217777384da6ad3268e8e03b47eafcd5bf110c5501986781d"
+      url "https://github.com/mehdi0/BEL/releases/download/v1.3.0/bel-1.3.0-linux-x86_64.tar.gz"
+      sha256 "501b309682dd440558cb4ce3862eee43eb74106aaab905e93ff89850c0ce28fe"
     end
   end
 
